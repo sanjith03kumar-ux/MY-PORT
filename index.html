@@ -363,6 +363,13 @@ noscript style{display:none}
   .c-row i{width:64px}
   .c-row{font-size:17px;flex-wrap:wrap;gap:4px 14px}
 }
+/* phones (portrait): use the portrait photo, keep face below nav and text below face */
+@media (max-width:820px) and (orientation:portrait){
+  .hero-bg{background-image:var(--img-m);background-size:100% auto;background-position:center top;transform-origin:50% 0}
+  .hero-inner{padding-top:calc(80vw + 12px);padding-bottom:calc(96px + env(safe-area-inset-bottom,0px));gap:12px}
+  .tagline{font-size:clamp(19px,5.4vw,24px)}
+  .roles{font-size:clamp(16px,4.6vw,22px)}
+}
 @media (hover:none){.cursor-glow{display:none}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
